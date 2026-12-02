@@ -1,0 +1,49 @@
+
+.offers-section {
+  padding: 40px 20px;
+  text-align: center;
+  background: #fff8f2;
+}
+
+.offers-section h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.offers-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.offer-card {
+  width: 250px;
+  padding: 25px 15px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+  border: 1px solid #ffccaa;
+}
+
+.offer-card h3 {
+  color: #333;
+}
+
+.offer-card h2 {
+  color: #ff5722;
+  font-size: 30px;
+}
+
+.offer-card p {
+  color: #666;
+}
+
+.offer-card span {
+  display: inline-block;
+  padding: 8px 12px;
+  background: #ff5722;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+}
